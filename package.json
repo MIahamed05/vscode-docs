@@ -13,7 +13,8 @@
     "lint": "eslint **/*.js",
     "prepare": "husky install",
     "generate-sidebar": "node ./build/generate-sidebar.js",
-    "serve": "npm run generate-sidebar && docsify serve ."
+    "serve": "npm run generate-sidebar && docsify serve .",
+    "test": "echo \"No tests specified\""
   },
   "devDependencies": {
     "docsify-cli": "^4.4.4",
